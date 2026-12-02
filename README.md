@@ -1,5 +1,9 @@
 # PULSAR
 
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/sunxi123987/makefun-arcade-game-v2/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/sunxi123987/makefun-arcade-game-v2/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 **PULSAR** — one button, one ring, everything burns. An original arcade game built for the [make.fun best arcade game bounty](https://make.fun/c/best-arcade-game-20261201-2000).
 
 You are a pulsar star in a crowded void. Hostile shapes drift in from the edges in escalating waves — you have no gun. Your only weapon is the pulse: hold SPACE or CLICK to charge a ring of light, release to burn everything the ring touches. Kills up close pay triple (POINT BLANK), chained kills raise a combo multiplier up to x8, and the longer you let them come close before you burn them, the richer you get.
