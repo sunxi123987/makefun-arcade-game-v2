@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PULSAR — one button, one ring</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #07081a;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    position: relative;
+    width: min(100vw, calc(100vh * 1.5));
+    aspect-ratio: 3 / 2;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    background: #0e1033;
+  }
+  #mute {
+    position: absolute;
+    right: 10px;
+    bottom: 8px;
+    color: rgba(165, 180, 252, 0.7);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    pointer-events: none;
+  }
+  #debug {
+    position: absolute;
+    left: 10px;
+    bottom: 8px;
+    color: #fb7185;
+    font-size: 12px;
+    font-family: monospace;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game"></canvas>
+  <div id="mute">SOUND — M</div>
+  <div id="debug"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
